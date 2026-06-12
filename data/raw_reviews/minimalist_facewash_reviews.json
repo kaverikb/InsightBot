@@ -1,0 +1,87 @@
+[
+    {
+        "title": "Minimalist  face wash",
+        "description": "Very good product, you should definitely buy it. After washing, the skin feels very smooth. It's a great product.",
+        "name": "Sraya Sarkar",
+        "createdOn": "2026-03-16 18:25:13",
+        "likeCount": "0",
+        "id": 58983335,
+        "variantId": 5121986,
+        "isBuyer": true,
+        "images": [
+            "https://images-static.nykaa.com/prod-review/1773665908659_acf8558b-8b6e-4600-82ae-ac40762df2c5_1.jpg",
+            "https://images-static.nykaa.com/prod-review/1773665922082_232d7840-793b-41f6-a767-772039b6809b_1.jpg"
+        ],
+        "profilePic": "https://images-static.nykaa.com/media/userprofile/prod-review/s.jpg",
+        "createdOnText": "16/03/2026",
+        "rating": 5
+    },
+    {
+        "title": "Good ",
+        "description": "Good product ",
+        "name": "Abhisha Patel",
+        "createdOn": "2024-07-11 15:02:57",
+        "likeCount": "15",
+        "id": 51699607,
+        "variantId": 5121986,
+        "isBuyer": true,
+        "images": [
+            "https://images-static.nykaa.com/prod-review/1720690375256_343f111c-4267-40e7-a3bd-336c99ce45a5_1.jpeg",
+            "https://images-static.nykaa.com/prod-review/1720784996956_56f8e9c9-dfc0-40bb-80f8-70d3816d87de_1.jpeg"
+        ],
+        "profilePic": "https://images-static.nykaa.com/media/userprofile/prod-review/a.jpg",
+        "createdOnText": "11/07/2024",
+        "rating": 5
+    },
+    {
+        "title": "Good product ",
+        "description": "First time purchase this cleanser ",
+        "name": "Manju Maru",
+        "createdOn": "2023-05-09 13:08:07",
+        "likeCount": "11",
+        "id": 35085503,
+        "variantId": 5121986,
+        "isBuyer": true,
+        "images": [
+            "https://images-static.nykaa.com/prod-review/1683637754205_d28725bf-43f8-4a27-a219-b9d8154fcae7_1.jpg",
+            "https://images-static.nykaa.com/prod-review/1683637761330_0fd24546-9d15-47f8-9a8b-c92eb7023cff_1.jpg"
+        ],
+        "profilePic": "https://images-static.nykaa.com/media/userprofile/prod-review/m.jpg",
+        "createdOnText": "09/05/2023",
+        "rating": 5
+    },
+    {
+        "title": "Good !",
+        "description": "Great cleanser go for it !",
+        "name": "Priyamvada Singh",
+        "createdOn": "2022-11-06 12:15:05",
+        "likeCount": "13",
+        "id": 30010587,
+        "variantId": 5121986,
+        "isBuyer": true,
+        "images": [
+            "https://images-static.nykaa.com/prod-review/1667736937501_b2c70f3e-1800-4854-9069-cd281dd9d4ae_1.jpg",
+            "https://images-static.nykaa.com/prod-review/1667736947416_35751121-1e2d-4129-b535-5a31b6d2d4e2_1.jpg"
+        ],
+        "profilePic": "https://images-static.nykaa.com/media/userprofile/prod-review/p.jpg",
+        "createdOnText": "06/11/2022",
+        "rating": 5
+    },
+    {
+        "title": "Amazing 🤩",
+        "description": "Skin get brighter in a single use . ",
+        "name": "Arundhati",
+        "createdOn": "2022-09-15 03:10:44",
+        "likeCount": "34",
+        "id": 28575649,
+        "variantId": 5121986,
+        "isBuyer": true,
+        "images": [
+            "https://images-static.nykaa.com/prod-review/1663211409116_ec95892b-96ae-421a-b8a0-44b2d4ba2528_1.jpg",
+            "https://images-static.nykaa.com/prod-review/1663211437914_f1da6f03-9685-40e6-9751-4312ffa85ce5_1.jpg"
+        ],
+        "profilePic": "https://images-static.nykaa.com/media/userprofile/prod-review/a.jpg",
+        "createdOnText": "15/09/2022",
+        "rating": 5
+    }
+]
